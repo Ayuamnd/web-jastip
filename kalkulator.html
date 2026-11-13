@@ -123,7 +123,7 @@ function calc(){
     const p = num(r.querySelector('.pj').value), l = num(r.querySelector('.lb').value), t = num(r.querySelector('.tg').value);
     
     const vol = (p && l && t) ? (p * l * t) / 5 : 0; // berat volume (gram)
-    const selisih = (vol > 2 * gr && gr > 0) ? vol - (2 * gr) : 0; // volume > 2x berat
+    const selisih = (vol > 3 * gr && gr > 0) ? vol - (2 * gr) : 0; // volume > 2x berat
     const biayaVol = selisih * 100; // (volume - (berat x 2)) x 100
     
     const jp = yen * kurs + fee;
@@ -133,8 +133,8 @@ function calc(){
     if (vol) {
       volInfo = `Volume: ${p}×${l}×${t} ÷ 5 = <b>${Math.round(vol)} gr</b>` +
         (selisih > 0 
-          ? `<br>Volume > 2× berat → selisih <b>${Math.round(selisih)} gr</b> (+${rp(biayaVol)})<br>` 
-          : `<br>Volume belum melebihi 2× berat, pakai berat asli.<br>`);
+          ? `<br>Volume > 3× berat → selisih <b>${Math.round(selisih)} gr</b> (+${rp(biayaVol)})<br>` 
+          : `<br>Volume belum melebihi 3× berat, pakai berat asli.<br>`);
     }
 
     const detailTax = selisih > 0 
