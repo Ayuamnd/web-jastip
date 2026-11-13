@@ -196,3 +196,14 @@ footer{text-align:center;font-size:.8rem;color:#8a6f6f;padding:0 16px 28px}
 }
 button.btn{cursor:pointer;font-size:1rem}
 
+ul {
+  padding-left: 20px;      /* Mengatur jarak menjorok titik dari pinggir kiri */
+  margin-top: 10px;
+  margin-bottom: 15px;
+  list-style-type: disc;
+}
+
+ul li {
+  margin-bottom: 8px;      /* Memberi jarak spasi antar poin ke bawah */
+  line-height: 1.6;        /* Membuat tinggi baris teks nyaman dibaca */
+}
